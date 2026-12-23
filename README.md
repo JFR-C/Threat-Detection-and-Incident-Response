@@ -1039,7 +1039,7 @@ typically by improving the preventive controls or other risk treatments.
 --------
 ### XI. Cybercrime and Threat Actors
 
-#### 1. World Cybercrime Index
+#### 1. World Cybercrime Index (2024)
   + Sources/Websites: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0297312 and https://www.ox.ac.uk/news/2024-04-10-world-first-cybercrime-index-ranks-countries-cybercrime-threat-level
     
   + Following three years of intensive research, an international team of researchers have compiled the first ever ‘World Cybercrime Index’, which identifies the globe’s key cybercrime hotspots by ranking the most significant sources of cybercrime at a national level (date: 2024).
@@ -1079,8 +1079,8 @@ typically by improving the preventive controls or other risk treatments.
 	19. Netherlands		- 1.92
 	20. Latvia		- 1.68
 	```
-
-#### 2. Fighting cybercrime around the world 
+  
+#### 2. Fighting cybercrime around the world (updated 2026)
 
 > European Cybercrime Centre (EC3 - Europol)
  + Website: https://www.europol.europa.eu/about-europol/european-cybercrime-centre-ec3
@@ -1100,11 +1100,14 @@ typically by improving the preventive controls or other risk treatments.
 
   + It consists of a standing operational team of cyber liaison officers from several EU Member States and non-EU cooperation partners, who are based in Europol headquarters and complemented with EC3 staff. The cyber liaison officers come from:
      + 13 EU Member States (Austria, Belgium, Czechia, Finland, France, Germany, Italy, the Netherlands, Romania, Poland, Sweden, Denmark and Spain, which is represented by two agencies: Policía Nacional and Guardia Civil);
-     + 7 non-EU partner countries (Australia, Canada, Colombia*, Norway, Switzerland, the United Kingdom, and the United States, which is represented by four agencies: the Federal Bureau of Investigation, the Secret Service, the Internal Revenue Service, and the Homeland Security Investigations);
+     + 6 non-EU partner countries (Australia, Canada, Norway, Switzerland, the United Kingdom, and the United States, which is represented by four agencies: Federal Bureau of Investigation, Secret Service, Internal Revenue Service, and Homeland Security Investigations);
      + Europol’s European Cybercrime Centre (EC3).
 
   + Over the past decade, the J-CAT has been instrumental in numerous high-profile operations, such as:
-     + Operation ALICE (2026)
+     + Operation Eastwood (2026)
+	   + Between 14 and 17 July 2026, coordinated by Europol and Eurojust, authorities from 12 countries conducted simultaneous actions against the members and infrastructure of the pro-Russian cybercrime network NoName057(16), with support from ENISA and seven additional countries.
+	   + The actions led to multiple arrests and the disruption of an attack-infrastructure consisting of over one hundred computer systems worldwide, while a major part of the group's central server infrastructure was taken offline.
+	 + Operation ALICE (2026)
        + A global operation led by German authorities and supported by Europol was launched against one of the largest networks of fraudulent platforms in the dark web named “Alice with Violence CP”.
        + 23 countries joined forces in 'Operation Alice,' which targeted the dark web platform operator who was running more than 373 000 fraudulent websites advertising child sexual abuse material (CSAM) and cybercrime-as-a-service (CaaS) offerings.
      + Operation LIGHTNING (2026)
@@ -1135,10 +1138,10 @@ typically by improving the preventive controls or other risk treatments.
      + Operation Fifth-Element (2021)
        + A total of 12 individuals wreaking havoc across the world with ransomware attacks against critical infrastructure were targeted as the result of a law enforcement and judicial operation involving eight countries. More than 50 foreign investigators, including six Europol specialists, were deployed to Ukraine for the action day to assist the National Police with conducting jointly investigative measures.
        + These attacks are believed to have affected over 1800 victims in 71 countries. These cyber actors were known for specifically targeting large corporations, effectively bringing their business to a standstill.
-
+  
 #### 3.1. ENISA statistics regarding AI Powered Threats in 2026
 
-  + The report is based on a curated collection of 277 records published between 16 March and 3 November 2026, covering incidents, campaigns, advisories, research and demonstrations. 
+  > The report is based on a curated collection of 277 records published between 16 March and 3 November 2026, covering incidents, campaigns, advisories, research and demonstrations. 
   + Source (2026) - https://www.enisa.europa.eu/sites/default/files/2026-12/ENISA_Technical_Advisory_Defending_Against_AI_Threats_draft.pdf
 
   + Most frequent mapped MITRE ATT&CK tactics observed in AI-powered attacks (277 curated records from 16 March to 3 November 2026)
@@ -1166,10 +1169,20 @@ typically by improving the preventive controls or other risk treatments.
     + T1567 - Exfiltration Over Web Service			- 5,7%
     + T1552.001 - Credentials In Files				- 4%
 
-
+   + Emergence of Agentic Offensive Frameworks (AOFs)
+     + By June 2026, Agentic Offensive Frameworks (AOFs), combining autonomous LLM-powered agents, offensive tools and shared memory, had emerged as a growing cybersecurity concern.
+	 + AOF capabilities vary depending on the underlying models, connected tools and operator-defined workflows. They use commercial or open-weight models to turn an operator’s goals into sequences of actions.  
+	   They select tools, interpret results and try alternatives, allowing them to chain familiar attack techniques with less human intervention.
+	   AOFs can shorten the time between finding a vulnerable system and acting on it, leaving defenders less time to respond.
+	 + Public reporting points to growing operational use of AOFs in late 2026. AOF-assisted intrusions were observed from late August, followed by a reported increase in AI-assisted attacks across several sectors from September. 
+	 + ARTEX, PentestCode and CyberStrikeAI were among the most widely used frameworks in publicly visible deployments.
+	 + Focus on ARTEX
+	   + Malicious adoption of ARTEX was documented shortly after its July 2026 release.  
+	   + Reported ARTEX activity includes use by state-sponsored and financially motivated actors, with some attackers gaining privileged access within three hours of initial targeting. 
+  
 #### 3.2. ENISA Threat Landscape 2026
 
-  + The 2026 edition of the ENISA Threat Landscape analysed 8257 incidents covering the period from 1 January 2025 to 31 December 2025.
+  > The 2026 edition of the ENISA Threat Landscape analysed 8257 incidents covering the period from 1 January 2025 to 31 December 2025.
   + Source (2026) - https://www.enisa.europa.eu/publications/enisa-threat-landscape-2026
 
   + Threat Overview
@@ -1218,7 +1231,7 @@ typically by improving the preventive controls or other risk treatments.
 
 #### 3.3. ENISA Threat Landscape 2025
 
-  + The 2025 edition of the ENISA Threat Landscape analysed 4875 incidents covering the period from 1 July 2024 to 30 June 2025.
+  > The 2025 edition of the ENISA Threat Landscape analysed 4875 incidents covering the period from 1 July 2024 to 30 June 2025.
   + Source (2025) - https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025
 
   + Threat Overview
@@ -1256,7 +1269,7 @@ typically by improving the preventive controls or other risk treatments.
 
 #### 3.4. ENISA Threat Landscape 2024
  
-  + The 2024 edition of the ENISA Threat Landscape coverss<R4W the period from July 2023 to June 202.
+  > The 2024 edition of the ENISA Threat Landscape covers the period from July 2023 to June 2022.
   + Source (2024) - https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024
 
   + Most active ransomware strains (reporting period = July 2023 - June 2024)
