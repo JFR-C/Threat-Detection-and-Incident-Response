@@ -1106,7 +1106,7 @@ typically by improving the preventive controls or other risk treatments.
   + Over the past decade, the J-CAT has been instrumental in numerous high-profile operations, such as:
      + Operation ALICE (2026)
        + A global operation led by German authorities and supported by Europol was launched against one of the largest networks of fraudulent platforms in the dark web named “Alice with Violence CP”.
-       + 23 countries joined forces in 'Operation Alice,' which targeted the dark web platform operator who was running more than 373 000 fraudulent websites advertising child sexual abuse material (CSAM) and cybercrime-as-a-service (CaaS) offerings).
+       + 23 countries joined forces in 'Operation Alice,' which targeted the dark web platform operator who was running more than 373 000 fraudulent websites advertising child sexual abuse material (CSAM) and cybercrime-as-a-service (CaaS) offerings.
      + Operation LIGHTNING (2026)
        + Europol in collaboration with law enforcement agencies from Austria, France, the Netherlands, and the USA, alongside Eurojust, targeted the malicious proxy service ‘SocksEscort’, which allegedly compromised over 369 000 routers and Internet of Things devices in 163 countries, and offered ‘SocksEscort’ customers over 35 000 proxies in recent years.
        + Law enforcement agencies successfully took down and seized 34 domains as well as 23 servers located in seven countries. In addition, the United States froze a total of USD 3.5 million in cryptocurrency.
@@ -1136,8 +1136,40 @@ typically by improving the preventive controls or other risk treatments.
        + A total of 12 individuals wreaking havoc across the world with ransomware attacks against critical infrastructure were targeted as the result of a law enforcement and judicial operation involving eight countries. More than 50 foreign investigators, including six Europol specialists, were deployed to Ukraine for the action day to assist the National Police with conducting jointly investigative measures.
        + These attacks are believed to have affected over 1800 victims in 71 countries. These cyber actors were known for specifically targeting large corporations, effectively bringing their business to a standstill.
 
-#### 3.1. ENISA Threat Landscape 2026
+#### 3.1. ENISA statistics regarding AI Powered Threats in 2026
 
+  + The report is based on a curated collection of 277 records published between 16 March and 3 November 2026, covering incidents, campaigns, advisories, research and demonstrations. 
+  + Source (2026) - https://www.enisa.europa.eu/sites/default/files/2026-12/ENISA_Technical_Advisory_Defending_Against_AI_Threats_draft.pdf
+
+  + Most frequent mapped MITRE ATT&CK tactics observed in AI-powered attacks (277 curated records from 16 March to 3 November 2026)
+    + Initial Access - 60,3%
+	+ Execution - 33,2%
+	+ Credential Access	- 25,3%
+	+ Reconnaissance - 33,2%
+	+ Exfiltration - 19,9%
+	+ Collection - 17,3%
+	+ Ressource Development - 16,6%
+	+ Defense Evasion - 13%
+	+ Impact - 9%
+	+ Lateral Movement - 5,8%
+
+  + Top 10 MITRE ATT&CK techniques observed in AI-powered attacks (277 curated records from 16 March to 3 November 2026)
+    + T1059 - Command and Scripting Interpreter 	- 19,3% 
+    + T1190 - Exploit Public-Facing Application   	- 15,8% 
+    + T1566 - Phishing  							- 13% 
+    + T1078 - Valid Accounts  						- 8,6%
+    + T1552 - Unsecured Credentials  				- 8,6%
+    + T1595 - Active Scanning  						- 7,5%
+    + T1195.001 - Compromise Software Dependencies  - 6%
+          		  and Development Tools
+    + T1204 - User Execution       					- 5,7%
+    + T1567 - Exfiltration Over Web Service			- 5,7%
+    + T1552.001 - Credentials In Files				- 4%
+
+
+#### 3.2. ENISA Threat Landscape 2026
+
+  + The 2026 edition of the ENISA Threat Landscape analysed 8257 incidents covering the period from 1 January 2025 to 31 December 2025.
   + Source (2026) - https://www.enisa.europa.eu/publications/enisa-threat-landscape-2026
 
   + Threat Overview
@@ -1184,10 +1216,11 @@ typically by improving the preventive controls or other risk treatments.
     + AI = a force multiplier
       + AI is likely to further accelerate threat activity. While it will highly likely continue to primarily act as a force multiplier, 2026 may see an increased number of the kill chain’s phases being directly enabled by AI, with possible experimentation of Human-out- of-the-loop proof of concepts.
 
-#### 3.2. ENISA Threat Landscape 2025
+#### 3.3. ENISA Threat Landscape 2025
 
+  + The 2025 edition of the ENISA Threat Landscape analysed 4875 incidents covering the period from 1 July 2024 to 30 June 2025.
   + Source (2025) - https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025
-    
+
   + Threat Overview
     + Top 5 targeted sectors in the EU
       + Public administration (38,2%)
@@ -1221,8 +1254,9 @@ typically by improving the preventive controls or other risk treatments.
     + Despite a reported decrease of 11% compared to the previous ETL, ransomware remained the most impactful cybercrime tool. 
       Initial Access Brokers continued trading low-cost, high-volume VPN and RDP access.
 
-#### 3.3. ENISA Threat Landscape 2024
-
+#### 3.4. ENISA Threat Landscape 2024
+ 
+  + The 2024 edition of the ENISA Threat Landscape coverss<R4W the period from July 2023 to June 202.
   + Source (2024) - https://www.enisa.europa.eu/publications/enisa-threat-landscape-2024
 
   + Most active ransomware strains (reporting period = July 2023 - June 2024)
