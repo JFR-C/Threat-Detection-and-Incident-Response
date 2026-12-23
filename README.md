@@ -1080,7 +1080,7 @@ typically by improving the preventive controls or other risk treatments.
 	20. Latvia		- 1.68
 	```
   
-#### 2. Fighting cybercrime around the world (updated 2026)
+#### 2. Fighting cybercrime around the world (updated in 2026)
 
 > European Cybercrime Centre (EC3 - Europol)
  + Website: https://www.europol.europa.eu/about-europol/european-cybercrime-centre-ec3
@@ -1090,6 +1090,7 @@ typically by improving the preventive controls or other risk treatments.
  + Since its establishment in 2013, EC3 has made a significant contribution to the fight against cybercrime and it has been involved in many high-profile operations and hundreds of operational-support deployments. 
  
 > Joint Cybercrime Action Taskforce (J-CAT)
+ + Website: https://www.europol.europa.eu/how-we-work/services-support/operational-coordination-support/joint-cybercrime-action-taskforce 
  + The Joint Cybercrime Action Taskforce (J-CAT) was launched in September 2014. Located at Europol’s European Cybercrime Centre (EC3), it helps fighting cybercrime within and outside the EU.
  
   + J-CAT’s objective is to drive intelligence-led, coordinated action against key cybercrime threats and targets by facilitating the joint identification, prioritisation, preparation, initiation and execution of cross-border investigations and operations by its partners. It tackles:
